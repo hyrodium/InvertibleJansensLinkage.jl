@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "InvertibleJansensLinkage.jl"
+abstract: >-
+  A Julia package to compute, evaluate and draw Theo Jansen's linkage, and to
+  find a linkage that walks both forward and backward, switched by moving a
+  single ground pivot.
+type: software
+authors:
+  - family-names: Horikawa
+    given-names: Yuto
+    email: hyrodium@gmail.com
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/hyrodium/InvertibleJansensLinkage.jl"
+keywords:
+  - Julia
+  - linkage
+  - Strandbeest
+  - Theo Jansen
+  - mechanism design
